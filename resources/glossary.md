@@ -20,11 +20,15 @@
 
 **Context window:** The working information a model can consider in one request/conversation.
 
+**Context engineering:** Designing which rules, project facts, task instructions, evidence, and tool results an AI receives, plus how those sources stay current and trusted.
+
 **Copilot:** A general term and product name for an assistant that works alongside a person, often in an editor.
 
 ## D–F
 
 **Diff:** A view of exactly what changed between versions of files.
+
+**Deepfake:** Synthetic or manipulated media made to resemble a real person, event, or source. The term often implies a risk of deception, but not every synthetic work is deceptive.
 
 **Embedding:** A numeric representation that lets software compare meaning/similarity. You can use embedding tools without understanding the math.
 
@@ -38,9 +42,15 @@
 
 **Grounding:** Connecting an answer to supplied or retrieved evidence.
 
+**Governance:** The owners, rules, evidence, approvals, monitoring, and accountability around an AI use.
+
 **Hallucination:** A plausible-looking output that is false, unsupported, or invented.
 
 **Inference:** Running a trained model to generate an output. It also means a reasoned conclusion, so context matters.
+
+**Human in/on the loop:** A person approves each action (“in”) or supervises a system and intervenes when needed (“on”). The phrase matters only if the person has information, time, authority, and a real stop control.
+
+**Idempotency:** Designing an action so a retry does not create a duplicate charge, message, record, or other side effect.
 
 **LLM:** Large language model, a model built to work with language and often code.
 
@@ -64,6 +74,8 @@
 
 **Prompt injection:** Untrusted content attempting to override instructions or manipulate tool use.
 
+**Provenance:** Information about where content came from, how it was generated or edited, and which sources/tools/people were involved.
+
 ## Q–S
 
 **Quantization:** Compressing model weights to use less memory/compute, usually with a quality tradeoff.
@@ -74,6 +86,8 @@
 
 **Schema:** A precise description of required data fields, types, and allowed values.
 
+**Shadow mode:** Running a system and recording what it would do without letting it take the final action, so behavior can be compared safely.
+
 **System prompt:** High-priority instructions used by an AI application to define stable behavior and boundaries.
 
 ## T–Z
@@ -83,6 +97,8 @@
 **Token:** A small unit of text processed by a language model. It is not exactly a word.
 
 **Tool calling:** A model produces a structured request for an approved external function, such as search or a database query.
+
+**Trust boundary:** A point where data or control crosses between systems, users, permission levels, or organizations and must be validated/authorized.
 
 **Training data:** Material used to adjust a model's learned parameters.
 

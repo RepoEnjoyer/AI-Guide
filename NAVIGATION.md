@@ -18,6 +18,20 @@ Use this page as the compact table of contents.
 - [11 · Everyday workflows](guide/11-everyday-workflows.md)
 - [12 · Safety, privacy, and evaluation](guide/12-safety-privacy-evaluation.md)
 - [13 · Prototype to production](guide/13-prototype-to-production.md)
+- [14 · Context engineering](guide/14-context-engineering.md)
+- [15 · MCP and tool connections](guide/15-mcp-and-tool-connections.md)
+- [16 · Accessible and inclusive AI](guide/16-accessible-and-inclusive-ai.md)
+- [17 · Rights, ethics, and governance](guide/17-rights-ethics-and-governance.md)
+
+## Practice
+
+- [Hands-on lab index](labs/README.md)
+- [01 · Prompt bake-off](labs/01-prompt-bakeoff.md)
+- [02 · Vibe-coded app](labs/02-vibe-coded-app.md)
+- [03 · Safe automation](labs/03-safe-automation.md)
+- [04 · Source-grounded research](labs/04-source-grounded-research.md)
+- [05 · Context handoff](labs/05-context-handoff.md)
+- [Reading-notes app case study](case-studies/reading-notes-app.md)
 
 ## Reference
 
@@ -27,6 +41,9 @@ Use this page as the compact table of contents.
 - [Workflow cookbook](resources/workflow-cookbook.md)
 - [Glossary](resources/glossary.md)
 - [Further reading](resources/further-reading.md)
+- [30-day learning plan](resources/30-day-learning-plan.md)
+- [Deepfake and scam defense](resources/deepfakes-and-scams.md)
+- [FAQ](FAQ.md)
 
 ## Copy and use
 
@@ -35,3 +52,4 @@ Use this page as the compact table of contents.
 - [Vibe coding cheat sheet](cheatsheets/vibe-coding.md)
 - [Privacy checklist](cheatsheets/privacy-checklist.md)
 - [AI handoff](AI_HANDOFF.md)
+- [Tool permission matrix](templates/project/TOOL_PERMISSION_MATRIX.md)

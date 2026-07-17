@@ -11,7 +11,7 @@
 [![Last Verified](https://img.shields.io/badge/tools%20verified-2026--07--17-22d3ee?style=flat-square)](resources/free-tools.md)
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-f59e0b?style=flat-square)](LICENSE)
 
-**[Start here](START_HERE.md) · [Pick a tool](resources/model-picker.md) · [Learn prompting](guide/03-prompting.md) · [Start vibe coding](guide/04-vibe-coding.md) · [Copy a template](templates/README.md)**
+**[Start here](START_HERE.md) · [30-day plan](resources/30-day-learning-plan.md) · [Learn prompting](guide/03-prompting.md) · [Start vibe coding](guide/04-vibe-coding.md) · [Try a lab](labs/README.md) · [FAQ](FAQ.md)**
 
 </div>
 
@@ -35,6 +35,11 @@
 | research, learn, and work faster | [Everyday workflows](guide/11-everyday-workflows.md) | recipes for research, study, writing, and planning |
 | protect privacy and quality | [Safety and evaluation](guide/12-safety-privacy-evaluation.md) | a practical preflight and release checklist |
 | turn a prototype into a product | [Prototype to production](guide/13-prototype-to-production.md) | a realistic path from demo to dependable software |
+| stop losing context between sessions | [Context engineering](guide/14-context-engineering.md) | durable project memory and clean context packets |
+| connect AI to files and apps | [MCP and tool connections](guide/15-mcp-and-tool-connections.md) | a permission and security review method |
+| make AI usable by more people | [Accessible and inclusive AI](guide/16-accessible-and-inclusive-ai.md) | concrete interface, media, and evaluation checks |
+| understand rights and responsibility | [Rights and governance](guide/17-rights-ethics-and-governance.md) | consent, disclosure, ownership, and risk controls |
+| learn by doing | [Hands-on labs](labs/README.md) | five guided projects with evidence and rubrics |
 
 ## The guide at a glance
 
@@ -70,6 +75,19 @@ flowchart TD
 12. [Safety, privacy, and evaluation](guide/12-safety-privacy-evaluation.md): earn trust through checks
 13. [Prototype to production](guide/13-prototype-to-production.md): reliability, cost, and maintenance
 
+### Connecting and governing
+
+14. [Context engineering](guide/14-context-engineering.md): durable memory and relevant context
+15. [MCP and tool connections](guide/15-mcp-and-tool-connections.md): useful integrations with narrow permissions
+16. [Accessible and inclusive AI](guide/16-accessible-and-inclusive-ai.md): interfaces and media more people can use
+17. [Rights, ethics, and governance](guide/17-rights-ethics-and-governance.md): consent, disclosure, accountability, and practical controls
+
+### Practice
+
+- [Five hands-on labs](labs/README.md): compare, build, automate, research, and hand off
+- [Complete reading-notes app case study](case-studies/reading-notes-app.md): from vague idea to reliable slices
+- [30-day learning plan](resources/30-day-learning-plan.md): one useful outcome per day
+
 ## What makes this useful
 
 - **Task-first, not brand-first.** Start with the outcome, then choose a tool.
@@ -102,6 +120,10 @@ flowchart TD
 | [Prompt templates](templates/prompts/) | reusable prompts for research, coding, writing, and review |
 | [Project templates](templates/project/) | PRD, agent instructions, decisions, and evaluation sets |
 | [Cheat sheets](cheatsheets/) | one-screen reminders for prompting and vibe coding |
+| [Hands-on labs](labs/README.md) | guided practice with rubrics and evidence |
+| [30-day plan](resources/30-day-learning-plan.md) | structured path from first prompt to durable project |
+| [FAQ](FAQ.md) | direct answers to common AI and vibe-coding questions |
+| [Deepfake and scam defense](resources/deepfakes-and-scams.md) | a separate-channel verification playbook |
 | [AI handoff](AI_HANDOFF.md) | memory and maintenance notes for future AI contributors |
 
 ## A living guide

@@ -21,6 +21,7 @@ Copy these files into your project or prompt library. Replace bracketed fields a
 | [AGENTS.md](project/AGENTS.md) | durable instructions for coding agents |
 | [Decision record](project/DECISION_RECORD.md) | preserve why a choice was made |
 | [Evaluation case](project/EVAL_CASE.md) | compare prompts/models reliably |
+| [Tool permission matrix](project/TOOL_PERMISSION_MATRIX.md) | review connectors, MCP servers, APIs, and agents |
 | [AI handoff](../AI_HANDOFF.md) | continue this guide without losing context |
 
 ## Use templates well

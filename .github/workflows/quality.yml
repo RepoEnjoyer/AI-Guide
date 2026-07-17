@@ -14,6 +14,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Internal navigation
+        run: node scripts/check-internal-links.mjs
+      - name: Dated-page freshness
+        run: node scripts/check-freshness.mjs --max-days=120
       - name: Markdown style
         uses: DavidAnson/markdownlint-cli2-action@v20
         with:

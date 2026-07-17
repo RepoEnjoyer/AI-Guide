@@ -8,6 +8,22 @@ Primary and official sources are preferred. Product pages can change, so note th
 - [Anthropic prompt engineering overview](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview)
 - [Google prompt design strategies](https://ai.google.dev/gemini-api/docs/prompting-strategies)
 - [OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
+- [Model Context Protocol introduction](https://modelcontextprotocol.io/docs/getting-started/intro)
+- [MCP security best practices](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices)
+
+## Accessibility
+
+- [W3C WCAG overview](https://www.w3.org/WAI/standards-guidelines/wcag/)
+- [How to Meet WCAG 2.2 quick reference](https://www.w3.org/WAI/WCAG22/quickref/)
+- [W3C captions guidance](https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded)
+- [W3C visual description guidance](https://www.w3.org/WAI/media/av/description/)
+
+## Rights, governance, and fraud defense
+
+- [European Commission AI Act overview](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
+- [EU work on transparency of AI-generated content](https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content)
+- [FTC voice-cloning scam guidance](https://consumer.ftc.gov/consumer-alerts/2024/04/fighting-back-against-harmful-voice-cloning)
+- [FBI business email compromise guidance](https://www.fbi.gov/how-we-can-help-you/scams-and-safety/common-frauds-and-scams/business-email-compromise)
 
 ## Models and local AI
 

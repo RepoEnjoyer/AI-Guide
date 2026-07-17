@@ -2,7 +2,7 @@
 
 > **Outcome:** Know what must change before a demo becomes a product people can rely on.
 
-[← Safety and evaluation](12-safety-privacy-evaluation.md) · [Contents](../NAVIGATION.md) · [Back to README](../README.md)
+[← Safety and evaluation](12-safety-privacy-evaluation.md) · [Contents](../NAVIGATION.md) · [Next: Context engineering →](14-context-engineering.md)
 
 ## A demo proves possibility
 
@@ -112,4 +112,4 @@ At each step, define success, stop conditions, and who decides whether to expand
 
 Turn real failures into tests. Remove complexity that does not improve user outcomes. Review model/provider changes on a schedule. A small dependable product is more valuable than an impressive demo nobody can trust.
 
-[Choose a practical next project →](../templates/project/PROJECT_BRIEF.md)
+[Next: Give long projects durable context and memory →](14-context-engineering.md)

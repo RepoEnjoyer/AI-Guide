@@ -80,6 +80,17 @@ Save successful prompts, decisions, and examples. Reusable context is a better p
 3. [Free tools](resources/free-tools.md#local-ai)
 4. [Privacy checklist](cheatsheets/privacy-checklist.md)
 
+### The connected-agent builder, about 2 hours
+
+1. [Coding agents](guide/05-coding-agents.md)
+2. [Context engineering](guide/14-context-engineering.md)
+3. [MCP and tool connections](guide/15-mcp-and-tool-connections.md)
+4. Copy the [tool permission matrix](templates/project/TOOL_PERMISSION_MATRIX.md).
+
+### The full 30-day path
+
+Follow the [30-day learning plan](resources/30-day-learning-plan.md) to finish one tested workflow and one small project. It mixes reading with labs, evaluation, accessibility, privacy, and a cold-start handoff.
+
 ## The confidence ladder
 
 Use more checking as the consequences rise.
@@ -107,5 +118,7 @@ Free limits change, so confirm them in the [verified tool directory](resources/f
 ## When you are ready
 
 Build something you personally need. A tiny useful tool teaches more than ten disconnected demos. Write a one-page brief, build the smallest version, ask three people to use it, and record where they get stuck.
+
+If you learn best by doing, start with [Lab 01: Prompt bake-off](labs/01-prompt-bakeoff.md). Use the [FAQ](FAQ.md) when a term or decision blocks you.
 
 [Next: AI without the hype →](guide/01-ai-without-the-hype.md)

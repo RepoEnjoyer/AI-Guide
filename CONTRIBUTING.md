@@ -44,6 +44,16 @@ For free tools, state the kind of free access and the important limit. For bench
 - [ ] generated content was reviewed by a person
 - [ ] `AI_HANDOFF.md` was updated if structure or policy changed
 
+Run before submitting:
+
+```bash
+node scripts/check-internal-links.mjs
+node scripts/check-freshness.mjs --max-days=120
+npx markdownlint-cli2 --config .markdownlint.json '**/*.md'
+```
+
+The freshness check verifies dates, not truth. Re-open the primary source before updating a dated claim.
+
 ## AI-assisted contributions
 
 AI assistance is welcome. You remain responsible for every claim and change. In the pull request, say what AI helped with, which primary sources you checked, and how you verified the result. Never paste private repository data into an unapproved service.
