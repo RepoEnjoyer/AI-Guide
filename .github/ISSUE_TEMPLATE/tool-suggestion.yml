@@ -1,0 +1,56 @@
+name: Suggest a practical AI tool
+description: Suggest a tool with a clear use case, limitation, and official source.
+title: "[Tool]: "
+labels: [tool-suggestion]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool and official website
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: Specific beginner-friendly use case
+    validations:
+      required: true
+  - type: dropdown
+    id: free
+    attributes:
+      label: Type of free access
+      options:
+        - Recurring free plan
+        - Limited recurring credits
+        - Free model or API route
+        - Local or open-source software
+        - Not free
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Important limits and privacy notes
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official pricing, documentation, or license source
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date checked
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: checkboxes
+    id: disclosure
+    attributes:
+      label: Disclosure
+      options:
+        - label: I disclosed any employment, sponsorship, affiliate, or other relationship with this tool.
+          required: true

@@ -1,0 +1,42 @@
+name: Stale or incorrect information
+description: Report a claim, limit, benchmark, or link that needs updating.
+title: "[Update]: "
+labels: [documentation]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Page and section
+      placeholder: resources/free-tools.md, Coding and vibe coding
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What is currently stated?
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What should change?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official or primary source
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date checked
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Region, plan, model mode, or other context

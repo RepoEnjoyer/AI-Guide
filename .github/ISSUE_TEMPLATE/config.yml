@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security and privacy concern
+    url: https://github.com/RepoEnjoyer/AI-Guide/security
+    about: Do not post secrets or sensitive personal information in a public issue.
