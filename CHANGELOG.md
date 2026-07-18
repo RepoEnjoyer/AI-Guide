@@ -2,6 +2,12 @@
 
 Meaningful editorial and structural changes are recorded here. Current tool/benchmark details also carry dates in their own files.
 
+## 2026-07-18 · Faster model selection
+
+- added a one-page model selection cheat sheet
+- introduced the PACT check for privacy, accuracy, cost, and time
+- linked the new shortcut from the front page and compact navigation
+
 ## 2026-07-18 · Public-release polish
 
 - simplified the front page into a direct directory instead of another long guide chapter
