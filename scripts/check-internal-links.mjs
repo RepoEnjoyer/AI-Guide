@@ -75,4 +75,3 @@ if (failures.length) {
 }
 
 console.log(`Checked ${markdownFiles.length} Markdown files: internal links and anchors resolve.`);
-

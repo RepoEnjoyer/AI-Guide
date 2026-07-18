@@ -43,4 +43,3 @@ if (stale.length) {
   console.error("Stale time-sensitive pages:\n" + stale.join("\n"));
   process.exit(1);
 }
-
