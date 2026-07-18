@@ -1,135 +1,78 @@
 # Start here
 
-Welcome. You do not need to learn every AI product, memorize technical vocabulary, or read all 17 chapters. You need one real task, one capable tool, and a way to tell whether the result is actually useful.
+You do not need to learn every AI tool. Pick one useful problem, use one capable tool, and check whether the result actually helps.
 
-## Your first five-minute win
+[← Main guide](README.md) · [All chapters](NAVIGATION.md) · [Free tools](resources/free-tools.md)
 
-Pick a small task you already understand. Good choices include messy notes, a message you need to write, a confusing paragraph, or a tiny feature idea.
+## Your first 30 minutes
 
-Copy this prompt and replace the brackets:
+### 1. Pick one small task
 
-```text
-Context: [What is happening, who is this for, and what material matters?]
-Outcome: [What exact result do I want?]
-Rules: [What must it include, avoid, or preserve?]
-Evaluation: [What would make me say this is done?]
+Choose an input and output you can easily inspect:
 
-Input:
-[paste the material]
-```
+- turn rough notes into a plan
+- explain an unfamiliar code file
+- draft three versions of a message
+- summarize a document and list unanswered questions
+- plan one feature for a small app
+
+Avoid starting with “build my whole company” or “automate everything.” Large goals hide assumptions and make bad output difficult to diagnose.
+
+### 2. Use a clear prompt
+
+~~~text
+Context: What does the AI need to know?
+Outcome: What exact result do I need?
+Rules: What must it include, avoid, or preserve?
+Evaluation: How will I judge the result?
+~~~
 
 Example:
 
-```text
+~~~text
 Context: I am new to this topic and have 30 minutes per day.
 Outcome: Turn the notes below into a seven-day learning plan.
 Rules: Use free resources, define jargon, and include one practice task per day.
-Evaluation: Every day must have a goal, resource, exercise, and five-minute review.
+Evaluation: Every day has a goal, resource, exercise, and five-minute review.
 
 Notes:
 [paste notes]
-```
+~~~
 
-Read the result like an editor, not a spectator. Name one thing that works and one thing that needs repair:
+### 3. Inspect and repair
 
-```text
+Do not restart when the first answer is weak. Tell the AI exactly what needs to change:
+
+~~~text
 The daily structure works, but days 4 through 7 are too advanced.
-Revise only those days for a beginner. Keep the table and add one worked example.
-```
+Revise only those days for a beginner. Keep the same table format.
+~~~
 
-You just used the guide's first memorable habit: **CORE the request** with Context, Outcome, Rules, and Evaluation.
+Save prompts that work. A short notes file is more reliable than depending on chat history.
 
-## The four moves to remember
+## Choose a learning path
 
-1. **CORE it:** make the target clear.
-2. **Slice it:** ask for one useful piece you can inspect.
-3. **Prove it:** check the answer with sources, tests, or real use.
-4. **Ship it:** save the working prompt, result, and decision so you can repeat or undo it.
+| Path | Read | Finish by doing |
+|---|---|---|
+| Everyday AI | [AI basics](guide/01-ai-without-the-hype.md), [prompting](guide/03-prompting.md), [everyday workflows](guide/11-everyday-workflows.md) | test one prompt on three real tasks |
+| Vibe coding | [Choosing tools](guide/02-choosing-tools.md), [vibe coding](guide/04-vibe-coding.md), [coding agents](guide/05-coding-agents.md) | complete the [app lab](labs/02-vibe-coded-app.md) |
+| Automation | [Automation](guide/06-workflows-and-automation.md), [building AI apps](guide/08-building-ai-apps.md) | complete the [automation lab](labs/03-safe-automation.md) |
+| Private and local AI | [Choosing tools](guide/02-choosing-tools.md), [local AI](guide/07-local-ai.md) | test one local model and record its limits |
+| Connected agents | [Coding agents](guide/05-coding-agents.md), [context](guide/14-context-engineering.md), [MCP](guide/15-mcp-and-tool-connections.md) | complete a [permission matrix](templates/project/TOOL_PERMISSION_MATRIX.md) |
+| Full course | [30-day learning plan](resources/30-day-learning-plan.md) | finish one tested workflow and one small project |
 
-If a workflow feels confusing, return to those four moves.
-
-## Pick your route
-
-### I want better everyday answers, about 45 minutes
-
-1. [AI without the hype](guide/01-ai-without-the-hype.md)
-2. [Prompting](guide/03-prompting.md)
-3. Keep the [prompting cheat sheet](cheatsheets/prompting.md) nearby.
-4. Try one recipe from [everyday workflows](guide/11-everyday-workflows.md).
-
-**Finish line:** one reusable prompt tested on three real inputs.
-
-### I want to vibe code, about 2 hours plus a tiny project
-
-1. [Choosing tools](guide/02-choosing-tools.md)
-2. [Vibe coding](guide/04-vibe-coding.md)
-3. [Coding agents](guide/05-coding-agents.md)
-4. Copy the [project brief](templates/project/PROJECT_BRIEF.md).
-5. Try the [vibe-coded app lab](labs/02-vibe-coded-app.md).
-
-**Finish line:** one small feature that works, has evidence, and can be rolled back.
-
-### I want to automate repetitive work, about 90 minutes
-
-1. [Workflows and automation](guide/06-workflows-and-automation.md)
-2. Pick a recipe from the [workflow cookbook](resources/workflow-cookbook.md).
-3. Try the [safe automation lab](labs/03-safe-automation.md).
-4. Review [safety and evaluation](guide/12-safety-privacy-evaluation.md).
-
-**Finish line:** one trigger-to-output workflow with an approval gate and failure plan.
-
-### I want private or local AI, about 60 minutes
-
-1. [Choosing tools](guide/02-choosing-tools.md)
-2. [Local AI](guide/07-local-ai.md)
-3. Compare options in the [free tool directory](resources/free-tools.md#local-ai).
-4. Use the [privacy checklist](cheatsheets/privacy-checklist.md).
-
-**Finish line:** one local model tested on a safe example, with its limits recorded.
-
-### I want connected agents and tools, about 90 minutes
-
-1. [Coding agents](guide/05-coding-agents.md)
-2. [Context engineering](guide/14-context-engineering.md)
-3. [MCP and tool connections](guide/15-mcp-and-tool-connections.md)
-4. Copy the [tool permission matrix](templates/project/TOOL_PERMISSION_MATRIX.md).
-
-**Finish line:** one connection with the narrowest useful permissions and a clear approval boundary.
-
-### I want the complete challenge
-
-Follow the [30-day learning plan](resources/30-day-learning-plan.md). You will finish one tested workflow, one small project, a source-grounded research task, and a cold-start handoff another AI session can understand.
-
-## Use the confidence ladder
-
-The higher the consequence, the stronger the check.
+## Check more when the consequences rise
 
 | Level | Example | Minimum check |
 |---|---|---|
-| Playful | brainstorm names | read, compare, choose |
+| Low stakes | brainstorm names | read and choose |
 | Reversible | draft a private prototype | inspect output and test the main path |
 | Public | publish an article or deploy a site | source claims, proofread, test links and accessibility |
-| Sensitive | handle personal or company data | approved tools, data minimization, access controls, logs |
+| Sensitive | handle personal or company data | approved tools, data minimization, access controls |
 | High stakes | medical, legal, financial, or safety decisions | authoritative sources and qualified human review |
 
-## A sensible starter kit
+## Start learning
 
-You can begin without paying:
+If you want the basics, continue to [AI without the hype](guide/01-ai-without-the-hype.md).
 
-- one general assistant with a free plan
-- one free coding assistant if you build software
-- GitHub or another version-control host for recoverable progress
-- an optional local model through Ollama or LM Studio
-- a notes folder for successful prompts, decisions, sources, and failed cases
-
-Free limits change. Confirm them in the [verified tool directory](resources/free-tools.md) before depending on one.
-
-## Three traps to skip
-
-- **Tool collecting:** trying ten products before finishing one useful task.
-- **Prompt superstition:** searching for magic words instead of adding missing context and criteria.
-- **Demo confidence:** assuming something is reliable because the happy path worked once.
-
-Build something you personally need. A tiny useful tool teaches more than ten disconnected demos.
-
-[Next: Understand AI without the hype →](guide/01-ai-without-the-hype.md)
+If you already know what you need, return to the [main guide](README.md#find-what-you-need) and jump directly to it.

@@ -6,7 +6,7 @@ This is the complete map. If you are new, use [Start here](START_HERE.md) to get
 
 | Need | Shortcut |
 |---|---|
-| a useful result in five minutes | [First five-minute win](START_HERE.md#your-first-five-minute-win) |
+| a useful result in 30 minutes | [Beginner walkthrough](START_HERE.md#your-first-30-minutes) |
 | a reusable way to write prompts | [CORE prompting method](guide/03-prompting.md#the-core-method) |
 | a safe way to build with AI | [Vibe coding loop](guide/04-vibe-coding.md#the-small-slice-loop) |
 | a ready-to-copy starting point | [Templates](templates/README.md) |

@@ -4,10 +4,11 @@ Meaningful editorial and structural changes are recorded here. Current tool/benc
 
 ## 2026-07-18 · Public-release polish
 
-- rebuilt the front page around four memorable habits: CORE it, slice it, prove it, ship it
-- added a five-minute first win and goal-based learning routes with clear finish lines
-- simplified navigation and added shortcuts for the most common reader needs
-- refreshed the hero artwork and strengthened beginner-friendly chapter openings
+- simplified the front page into a direct directory instead of another long guide chapter
+- moved all 17 chapters and the most-used resources closer to the top
+- condensed beginner onboarding into one short walkthrough and a route table
+- restored a calmer hero with a plain description of the guide
+- added navigation shortcuts and strengthened beginner-friendly chapter openings
 - repaired repository-wide Markdown lint failures caused by trailing blank lines
 - rechecked every internal link, anchor, freshness marker, and Markdown file
 - kept external-link checks strict while excluding five official pages that block automated requests

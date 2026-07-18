@@ -6,8 +6,6 @@
 
 Make practical AI, vibe coding, prompting, workflows, and safety understandable to ordinary people. The guide should feel like a polished field manual: useful in minutes, deep enough to return to, and honest about uncertainty.
 
-The public-facing memory system is: **CORE it, slice it, prove it, ship it.** Use it where it helps readers connect chapters, but do not force the phrase into every page.
-
 ## Audience
 
 - beginners and non-technical readers
