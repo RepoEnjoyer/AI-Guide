@@ -10,6 +10,7 @@ Meaningful editorial and structural changes are recorded here. Current tool/benc
 - refreshed the hero artwork and strengthened beginner-friendly chapter openings
 - repaired repository-wide Markdown lint failures caused by trailing blank lines
 - rechecked every internal link, anchor, freshness marker, and Markdown file
+- kept external-link checks strict while excluding five official pages that block automated requests
 
 ## 2026-07-17 · Visual polish and quality-workflow repair
 

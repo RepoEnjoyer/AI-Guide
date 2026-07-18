@@ -29,6 +29,11 @@ jobs:
           args: >-
             --no-progress
             --accept 200,206,429
+            --exclude "^https://help\\.openai\\.com/en/articles/9275245-chatgpt-free-tier-faq$"
+            --exclude "^https://www\\.fbi\\.gov/how-we-can-help-you/scams-and-safety/common-frauds-and-scams/business-email-compromise$"
+            --exclude "^https://ideogram\\.ai/pricing$"
+            --exclude "^https://www\\.adobe\\.com/products/firefly/plans\\.html$"
+            --exclude "^https://www\\.canva\\.com/pricing/$"
             --max-retries 2
             --timeout 20
             "**/*.md"
