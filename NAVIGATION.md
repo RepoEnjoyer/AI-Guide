@@ -58,6 +58,7 @@ This is the complete map. If you are new, use [Start here](START_HERE.md) to get
 ## Copy and use
 
 - [Template index](templates/README.md)
+- [Model selection cheat sheet](cheatsheets/model-selection.md)
 - [Prompting cheat sheet](cheatsheets/prompting.md)
 - [Vibe coding cheat sheet](cheatsheets/vibe-coding.md)
 - [Privacy checklist](cheatsheets/privacy-checklist.md)
