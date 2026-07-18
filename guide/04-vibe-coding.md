@@ -10,7 +10,9 @@ Vibe coding is building software through natural-language direction, examples, a
 
 The safe version is not “accept everything until the demo works.” It is a tight loop of small changes, visible evidence, and saved decisions.
 
-## The golden loop
+## The small-slice loop
+
+The habit to remember is simple: **one feature, one proof, one safe checkpoint.**
 
 ```mermaid
 flowchart TD
@@ -22,7 +24,10 @@ flowchart TD
     F --> G["7. Choose the next slice"]
 ```
 
-Then repeat the same sequence for the next slice. Keeping the diagram one-directional also makes it readable on narrow GitHub layouts.
+Then repeat the sequence for the next slice. Each pass should leave the project working and easier to recover.
+
+> [!TIP]
+> If you cannot explain what changed, show that it works, and undo it safely, the slice is not finished yet.
 
 ## Step 1: shrink the idea
 

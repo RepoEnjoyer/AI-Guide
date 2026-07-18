@@ -1,6 +1,16 @@
 # Navigation
 
-Use this page as the compact table of contents.
+This is the complete map. If you are new, use [Start here](START_HERE.md) to get a shorter route based on your goal.
+
+## Open these first
+
+| Need | Shortcut |
+|---|---|
+| a useful result in five minutes | [First five-minute win](START_HERE.md#your-first-five-minute-win) |
+| a reusable way to write prompts | [CORE prompting method](guide/03-prompting.md#the-core-method) |
+| a safe way to build with AI | [Vibe coding loop](guide/04-vibe-coding.md#the-small-slice-loop) |
+| a ready-to-copy starting point | [Templates](templates/README.md) |
+| quick answers without a full chapter | [FAQ](FAQ.md) |
 
 ## Learn
 

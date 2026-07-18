@@ -8,6 +8,8 @@
 
 Most useful prompts contain four things:
 
+> **The sentence to remember:** A vague request makes the model guess the assignment. CORE removes the most expensive guesses.
+
 | Part | Question | Example |
 |---|---|---|
 | **C · Context** | What should the model know? | audience, source material, current state |
@@ -46,6 +48,17 @@ The reader should understand the audience, problem, and next action in 10 second
 ```
 
 It is strong because the model does not need to guess the audience, artifact, voice, prohibited claims, or success condition.
+
+## The 30-second CORE check
+
+Before sending a prompt, ask:
+
+- **Context:** Did I include the facts the model cannot know?
+- **Outcome:** Can I name the deliverable in one sentence?
+- **Rules:** Are my limits concrete instead of words like “good” or “professional”?
+- **Evaluation:** Could another person tell whether the result passed?
+
+If one answer is no, fix that part before making the prompt longer.
 
 ## Prompt patterns you will reuse
 
