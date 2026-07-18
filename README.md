@@ -91,6 +91,7 @@ You can also follow the complete [30-day learning plan](resources/30-day-learnin
 | Resource | Use it for |
 |---|---|
 | [Free AI tools](resources/free-tools.md) | current free plans, local options, limitations, and official links |
+| [Model selection cheat sheet](cheatsheets/model-selection.md) | choosing a model in 30 seconds with the PACT check |
 | [Model picker](resources/model-picker.md) | choosing by task, privacy, speed, and budget |
 | [Benchmark snapshot](resources/benchmark-snapshot.md) | dated model comparisons with caveats |
 | [Workflow cookbook](resources/workflow-cookbook.md) | ready-made research, content, support, and automation flows |
