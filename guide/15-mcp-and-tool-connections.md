@@ -13,7 +13,7 @@ Model Context Protocol (MCP) is an open standard for connecting AI applications 
 Think of it as a shared connector format, not a safety guarantee. A server can still be overpowered, vulnerable, malicious, or incorrectly configured.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["AI application / client"] --> B["MCP server"]
     B --> C["Approved data"]
     B --> D["Approved tools"]

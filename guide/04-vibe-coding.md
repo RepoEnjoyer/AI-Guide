@@ -14,15 +14,15 @@ The safe version is not “accept everything until the demo works.” It is a ti
 
 ```mermaid
 flowchart TD
-    A["Write one-page brief"] --> B["Plan a small slice"]
-    B --> C["AI implements"]
-    C --> D["Run and inspect"]
-    D --> E{"Meets criteria?"}
-    E -->|No| F["Describe exact failure"]
-    F --> C
-    E -->|Yes| G["Commit and choose next slice"]
-    G --> B
+    A["1. Write a one-page brief"] --> B["2. Plan one small slice"]
+    B --> C["3. Implement the slice"]
+    C --> D["4. Run and inspect"]
+    D --> E["5. Repair until criteria pass"]
+    E --> F["6. Commit the working slice"]
+    F --> G["7. Choose the next slice"]
 ```
+
+Then repeat the same sequence for the next slice. Keeping the diagram one-directional also makes it readable on narrow GitHub layouts.
 
 ## Step 1: shrink the idea
 

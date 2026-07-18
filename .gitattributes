@@ -1,0 +1,11 @@
+# This is a documentation project. Maintenance scripts should not make the
+# GitHub language bar describe the entire repository as JavaScript.
+scripts/* linguist-detectable=false
+
+# Normalize text files across Windows, macOS, and Linux contributors.
+* text=auto
+*.md text eol=lf
+*.mjs text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.svg text eol=lf

@@ -35,12 +35,11 @@ A plain model generates an answer. A tool-enabled assistant may search the web, 
 Strong use looks like this:
 
 ```mermaid
-flowchart LR
-    A["Define outcome"] --> B["Generate draft"]
-    B --> C["Check evidence"]
-    C --> D["Revise or test"]
-    D --> E["Approve"]
-    D --> B
+flowchart TD
+    A["1. Define the outcome"] --> B["2. Generate a draft"]
+    B --> C["3. Check the evidence"]
+    C --> D["4. Revise or test"]
+    D --> E["5. Approve or repeat"]
 ```
 
 ## What AI is good at

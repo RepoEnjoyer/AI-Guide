@@ -50,8 +50,10 @@ flowchart TD
     C --> D["4. Build or automate"]
     D --> E["5. Test and verify"]
     E --> F["6. Ship and improve"]
-    F --> C
+    F --> G["7. Save what worked"]
 ```
+
+Each new task starts the loop again with better prompts, examples, evaluations, and project memory.
 
 ### Foundations
 

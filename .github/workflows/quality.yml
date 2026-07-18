@@ -29,7 +29,6 @@ jobs:
           args: >-
             --no-progress
             --accept 200,206,429
-            --exclude-mail
             --max-retries 2
             --timeout 20
             "**/*.md"

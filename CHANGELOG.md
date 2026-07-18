@@ -2,6 +2,14 @@
 
 Meaningful editorial and structural changes are recorded here. Current tool/benchmark details also carry dates in their own files.
 
+## 2026-07-17 · Visual polish and quality-workflow repair
+
+- replaced backward-loop Mermaid diagrams with compact one-direction layouts to prevent clipping on narrow GitHub views
+- changed the MCP diagram to a vertical layout for better mobile rendering
+- removed Lychee's retired `--exclude-mail` option so link checks can run
+- excluded maintenance scripts from GitHub language statistics
+- normalized text line endings for cross-platform contributions
+
 ## 2026-07-17 · Expanded practical curriculum
 
 ### Added
